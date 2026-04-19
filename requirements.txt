@@ -1,0 +1,7 @@
+streamlit
+casparser
+pandas
+numpy
+plotly
+pyxirr
+openpyxl
